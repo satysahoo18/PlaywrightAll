@@ -11,6 +11,7 @@ test("End to End using Get By Locators",async({page})=>{
     .getByRole("button",{name:"Add To Cart"}).click();
     //The below line will first find out all the list items in the page and verify
     //  if the cart button is present in the listitem 
+    await page.pause()
     await page.getByRole("listitem").getByRole("button",{name:"Cart"}).click();
     await page.locator("div li").first().waitFor();
     await expect(page.getByText("Zara Coat 3")).toBeVisible();

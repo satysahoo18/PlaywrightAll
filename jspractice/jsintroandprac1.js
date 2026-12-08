@@ -33,7 +33,7 @@ let day1 = "sunday";
 //let day1 = "monday"; // not possible
 day1 = "monday";
 if(true){
-let  day1 = "monday"
+let  day1 = "monday1"
 console.log(day1)
 }
 function random(){

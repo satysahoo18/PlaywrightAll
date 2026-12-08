@@ -17,7 +17,6 @@ Feature: E2E Ecommerce Validation
    Then verify the order present in the order page
 
    Examples:
-    Examples:
   #will run two times
   |username | password| product|
   |satyabratasahoo981@gmail.com |satya1996| ADIDAS ORIGINAL|
@@ -33,7 +32,6 @@ Feature: E2E Ecommerce Validation
    Then verify the order present in the order page
 
    Examples:
-    Examples:
   #will run two times
   |username | password| product|
   |satyabratasahoo981@gmail.com |satya1996| ZARA COAT 3|

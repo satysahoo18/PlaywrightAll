@@ -6,12 +6,15 @@ const {Person}= require("./jsintroandprac4") // for importing any module or clas
 class Pet extends Person{
     constructor(lastName,firstName){
         super(lastName,firstName)
+        
     }
     // get location(){  //Location is not a method it is a property
     //     return "Keshav Nagar"
     // }
+    
 }
 
 let pet = new Pet("john","doe")
 console.log(pet.getName());
 console.log(pet.location)
+

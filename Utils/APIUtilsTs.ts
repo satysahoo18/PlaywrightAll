@@ -8,7 +8,7 @@ class APIUtils{
         this.loginPayload=loginPayload
     }
    
-    async getToken(){
+    async getToken():Promise<any>{
          const response :any = 
     await this.apiContext.post("https://rahulshettyacademy.com/api/ecom/auth/login",
         {

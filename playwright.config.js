@@ -36,6 +36,7 @@ export default defineConfig({
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     // trace: 'on-first-retry',
     trace: 'on',
+    permissions:["geolocation"],
     // Trace only on failure is good way to conserve memory and maintain the system stability.
     // trace: 'retain-on-failure',
     // screenshot: 'only-on-failure', 
